@@ -1,13 +1,11 @@
-# The View Model Programming Guide
-
 *This document describes the components of a View Model in Adventurer's Codex, and the various responsibilities, and techniques involved in developing them.*
 
-## Overview
+# Overview
 
 The View Model is a function-object that manages the data and display functionality of a particular part of Adventurer's Codex. These View Models are the basis for how Adventurer's Codex displays, tracks, updates, and records information entered by the user, and each View Model is responsible for handling events that relate to it's information.
 
 
-### Example
+## Example
 
 An example of a View Model in Adventurer's Codex is taken from the Notes View Model below:
 
@@ -76,7 +74,7 @@ The various attributes in the view model are bound to attributes in the view in 
 At the highest level, a view model is tasked with displaying data from the database to a user, responding to internal data changes, recording a user's changes, and persisting them back to the database.
 
 
-## The View Model Life Cycle
+# The View Model Life Cycle
 
 A view model can respond to many different events throughout the application, but there are 3 required events that every view model must provide endpoints for.
 
@@ -86,7 +84,7 @@ A view model can respond to many different events throughout the application, bu
 
 Each of these steps has a distinct purpose and set of actions that a view model should take.
 
-### Initialization
+## Initialization
 
 When the application is first initialized, each ViewModel is given a chance to set up any first time operations or state via a call to it's `init` method.
 
@@ -105,7 +103,7 @@ During this step, view models should set up any internal state that it requires,
 **Note** This method will only be called once per application load, when the app has finished starting up the base services, but before any data has been loaded in. During this step a character has not been loaded or set as active, and `init` should make no effort to set up character-dependant data.
 
 
-### Data Loading
+## Data Loading
 
 After the application has been initialized, but before the app is ready to display information to the user for them to begin using the app, the `load` method is invoked on each relevant View Model.
 
@@ -129,7 +127,7 @@ function NotesViewModel() {
 **Note** Since this method is called multiple times, a View Model should be sure to unsubscribe to all Notifications it has chosen to subscribe to when a character is unloaded. Failing to unsubscribe to events which were subscribed to in `load` will cause duplicate subscriptions. This issue is avoided by moving all possible Notification subscriptions to `init` instead.
 
 
-### Data Unloading
+## Data Unloading
 
 Once a user decides to unload a character's data, either by closing the page, or by switching characters, the `unload` method is invoked on the view models. View Models should use this call to unload, and persist any data that depends on the current character. It is recommended to persist any data that may not have been saved already, and to clear all fields in the view model to ensure that remnants are not left for the next character.
 
@@ -156,19 +154,19 @@ function NotesViewModel() {
 As mentioned above, this is the time to unsubscribe from all notifications or events subscribed to in the `load` call before they will be duplicated when a new character is loaded in.
 
 
-## Common Application-Wide Events
+# Common Application-Wide Events
 
 Although there are many different types of events in the Application LifeCycle that a View Model can be notified of, the most important events are listed here. While is is not mandatory that a View Model use these events, it is recommended.
 
 
-### Notification: global.save
+## Notification: global.save
 
 `Notifications.global.save`
 
 This notification is dispatched when the user has triggered an operation that requires the View Models to persist their data apart from loading/unloading a character or closing the page.
 
 
-## Handling Updates From Other Places
+# Handling Updates From Other Places
 
 View Models often have to be notified of data else where in the application changing, and react to said changes. One example is if a View Model needs to calculate a precomputed value, like a Skill Modifier.
 
@@ -180,7 +178,7 @@ Modifier = Proficiency Bonus + Ability Score Modifier
 
 In order to ensure that the values for a given skill's modifier is up to date, even if the player changes their Proficiency Bonus or Ability Score Modifier, the View Model needs to subscribe to events from the Ability Scores and Other Stats View Models.
 
-### Example
+## Example
 
 In the example code below, we can see that after the skills are loaded in, the Skills View Model sets up subscriptions to 2 different events: `AbilityScores.changed`, and `Stats.changed`. When either set of data is updated, the `dataHasChanged` method is invoked and the Skills View Model tells each of it's skills to reload their data from the database and recalculate any modifiers.
 
@@ -234,11 +232,11 @@ function SkillsViewModel() {
 **Remember** As in the above code, the `unload` call unsubscribes from any Notifications it previously subscribed to in the `load` call.
 
 
-## Utilities
+# Utilities
 
 View Models, especially Tab View Models are little more than containers for other View Models, and they have a very simple job: to pass on events to their children. Since this is the case, a set of View Model Utility functions have been created under the `utilities` directory in the application. If you need to pass along events to child view models you can use these utilities to save you some time.
 
-### Example
+## Example
 
 Here's an example taken from the Equipment Tab View Model. As you can see, this view model only passes on init, load, unload, and clear events to it's children.
 
