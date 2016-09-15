@@ -1,0 +1,1 @@
+Welcome to the Adventurer's Codex Wiki.
