@@ -2,7 +2,7 @@
 
 # Overview
 
-The View Model is a function-object that manages the data and display functionality of a particular part of Adventurer's Codex. These View Models are the basis for how Adventurer's Codex displays, tracks, updates, and records information entered by the user, and each View Model is responsible for handling events that relate to it's information.
+The View Model is a function-object that manages the data and displays functionality of a particular part of Adventurer's Codex. These View Models are the basis for how Adventurer's Codex displays, tracks, updates, and records information entered by the user, and each View Model is responsible for handling events that relate to its information.
 
 
 ## Example
