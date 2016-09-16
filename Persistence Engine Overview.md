@@ -85,7 +85,7 @@ There are a number of high-level API endpoints that modules can use to interact 
 Making a query using the Persistence Engine is very simple, and there are a number of ways to get at the data you might need.
 
 
-### Querying Tables
+### Querying All Tables
 
 To get a list of all of the tables in storage you can use the following API.
 
