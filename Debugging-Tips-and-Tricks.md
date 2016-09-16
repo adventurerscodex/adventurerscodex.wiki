@@ -83,6 +83,8 @@ You can also send user alerts like so:
 Notifications.userNotification.successNotification.dispatch('Woo!');
 ```
 
+![](https://dl.dropboxusercontent.com/s/v5ptk1enwuwdmnd/Screenshot%202016-09-16%2016.11.43.png?dl=0)
+
 This can be useful when tracking down issues that are caused when certain notifications are received.
 
 ### Listening for Notifications
