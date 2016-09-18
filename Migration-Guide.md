@@ -8,7 +8,7 @@ As such, any code change related to the following will require a migration:
 * Changing the value of a field
 * Renaming a field in the database
 
-Please note that adding a new field to the database will not require a migration
+**Note**: that adding a new field to the database will not require a migration
 as this be handled by a knockout.js mapping.
 
 In order to achieve migrations, before the knockout data is loaded, the migration process
@@ -39,7 +39,7 @@ The name of the migration file must follow the following convention:
 
 versionNumber_countOfMigration_affectedmodule
 
-Example: 110_1_skills
+Example: `110_1_skills`
 
 Clarification countOfMigration is required because more than one migration
 may occur within a particular version
@@ -49,6 +49,6 @@ may occur within a particular version
 A migration object is comprised of the following:
 
 * variable naming convention is the same as file naming convention, but prepend migration_ in front
-* the object should contain an attribute entitled 'name' (human readable name)
-* the object should contain an attribute entitled 'attribute' (i.e. 1.1.0)
-* the object should contain an attribute entitled 'migration' (a function)
+* the object should contain an attribute entitled `name` (human readable name)
+* the object should contain an attribute entitled `version` (i.e. 1.1.0)
+* the object should contain an attribute entitled `migration` (a function)
