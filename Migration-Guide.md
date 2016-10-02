@@ -30,6 +30,7 @@ A high-level process is outlined below:
 A migration requires performing the following:
 
 * Add a new migration file to the migrations folder
+* Add the src to the migration file in index.html
 * Add a new migration object to the migration file
 * Add the migration object name to the list of current migrations in fixtures.js
 
