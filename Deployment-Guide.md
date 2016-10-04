@@ -3,10 +3,21 @@
 - For Mac: ```brew install gnu-tar --with-default-names```
 
 # Version Deployment
+
+*Below are the steps for deploying a new feature branch to the production version of Adventurer's Codex.*
+
+## Merge Feature Branch to Develop
 - Update Changelog
-- Create new version tag on develop (mark as pre-release)
-- Clone repo
-- Delete old master locally if it exists
+- Create PR for current feature branch to develop.
+  - Once created, test and merge if correct
+
+## Prep Develop 
+- Create new version tag on develop
+  - Add version notes from changelog
+
+## Build Develop to Master
+- Clone repo or (just develop branch) locally
+  - Delete old master locally (if it exists)
 - Create new branch off of develop called master
 - Turn off branch protection on the master branch
 - Run the following:
