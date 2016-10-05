@@ -10,6 +10,7 @@
 - Update Changelog
 - Create PR for current feature branch to develop.
   - Once created, test and merge if correct
+- Update version number in settings.js and package.json
 
 ## Prep Develop 
 - Create new version tag on develop
