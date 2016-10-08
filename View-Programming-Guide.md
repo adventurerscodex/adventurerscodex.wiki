@@ -7,7 +7,7 @@ A view, of the context of this article, is any Knockout aware template or raw HT
 
 # Views and Business Logic
 
-When designing views it is important, for portability, and clarity, to abstract business logic away from the templates. Technically, Knockout allows for arbitrary Javascript to be executed inside of data-bindings. This should be avoided however as it leads to embedded, and therefore untestable code. Instead it is recommended to wrap all logic, or as much as possible, into a method on the ViewModel and use the value of that method as the binding. See the examples below.
+When designing views it is important, for portability, and clarity, to abstract business logic away from the views (templates). Technically, Knockout allows for arbitrary Javascript to be executed inside of data-bindings. This should be avoided however as it leads to embedded, and therefore untestable code. Instead it is recommended to wrap all logic, or as much as possible, into a method on the ViewModel and use the value of that method as the binding. See the examples below.
 
 **Bad**
 
