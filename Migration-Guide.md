@@ -18,7 +18,7 @@ A high-level process is outlined below:
 
 * Invoke the Persistence Service Migration method from init.js
 * Determine the application version of the app (settings.js)
-* Loop through the migrations fixtures.js
+* Loop through the migrations in migrations.js
 * Determine which migrations should be applied (by comparing current version against application version)
 * Loop through each required migration
 * Apply the migrations to the datastore
@@ -32,7 +32,7 @@ A migration requires performing the following:
 * Add a new migration file to the migrations folder
 * Add the src to the migration file in index.html
 * Add a new migration object to the migration file
-* Add the migration object name to the list of current migrations in fixtures.js
+* Add the migration object name to the list of current migrations in migrations.js
 
 ## Migration File
 
