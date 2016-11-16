@@ -15,3 +15,7 @@ Flatly
 * Danger  - #e74c3c;
 * Info    - #3498db;
 * Warning - #f39c12;
+
+Looking for more colors?
+--------------------------
+Look at the related colors [here](http://www.color-hex.com/color/2c3e50). The website also includes color palletes submitted by users.
