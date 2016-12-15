@@ -34,6 +34,7 @@ $ git add .
 $ git commit -am "{{Useful message here}}"
 $ git push -f origin master
 ```
+- Purge the cache on CloudFlare (to avoid caches of previous versions corrupting the new version)
 - Reenable branch protection on master
 
 Congratulations! You've successfully deployed a new version of Adventurer's Codex!
