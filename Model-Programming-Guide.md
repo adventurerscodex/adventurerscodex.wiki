@@ -18,11 +18,13 @@ function Note() {
     include: ['characterId', 'text', 'dateCreated']
   };
 
-  /* Model Properties */
+  /* Stored Properties */
 
   self.characterId = ko.observable();
   self.text = ko.observable();
   self.dateCreated = ko.observable(new Date());
+
+  /* Helper Methods */
 
   self.humanReadableDate = function() {
     // Let's pretend that Javascript has built-in formatting.
