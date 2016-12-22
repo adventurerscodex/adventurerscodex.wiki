@@ -111,12 +111,29 @@ Note that for this call the **Persistence Engine expects the actual function-obj
 **Note:** The `findAll` method, like it's name implies, returns a list of *all* records stored in the database for a particular table. With large data sets this is not very efficient as mapping operations are performed on every object in the returned set.
 
 
+##### Advanced Query Syntax
+
+As of v1.1 of Adventurer's Codex, the PersistenceService now supports a more granular query syntax.
+ 
+```js
+// This method takes a model type, a property and a value to match. 
+// It returns all results that match this filter.
+var europeans = PersistenceService.findAllBy(Person, 'ethnicity', 'european');
+
+
+// This method takes a model type, a property and a value to match. 
+// It returns the first result that matches or null if no match is found.
+var bob = PersistenceService.findFirstBy(Person, 'name', 'Bob');
+```
+
+These can be really useful for developers, and **is the recommended way to query database state in Adventurer's Codex.**
+
 #### Internal Query Syntax
 
 For example, the following code will retrieve a list of raw Person records from the database.
 
 ```js
-var rawPeople = PersistenceService._findAllObjs('Person');
+var rawPeople = PersistenceService.findAllObjs('Person');
 ```
 
 **Note:** This is probably not useful to you, as these are unmapped objects in their raw Javascript object form. This method is useful for accessing data in testing and debugging, or in doing database migrations as it does not depend on internal model state.
