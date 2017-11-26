@@ -18,6 +18,7 @@ $ cd charactersheet
 $ npm install
 $ npm run start
 ```
+Navigate to http://127.0.0.1:3000/ on your browser to view the application.
 
 ## Testing
 
