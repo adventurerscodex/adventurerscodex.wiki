@@ -1,3 +1,5 @@
+# Rewrite after December 2017, this is not accurate after v1.5.3
+
 *This document describes some tips and tricks to use when debugging issues during development of Adventurer's Codex. This document is **not static, and is heavily dependent on the internal workings of the app and it's build process.*
 
 # Overview
