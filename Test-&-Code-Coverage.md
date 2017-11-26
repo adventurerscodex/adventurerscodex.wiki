@@ -12,7 +12,7 @@ In order to generate the coverage metrics, the code must be analyzed by running 
 
 Once the tests have been successfully run, the coverage is updated and ready to be viewed. Navigate to the following directory to view the coverage:
 
-`/charactersheet/coverage/PhantomJS 1.9.8/lcov-report`
+`/charactersheet/coverage/PhantomJS 2.1.1/lcov-report`
 
 In this directory, there is an `index.html` file. This file contains the Code & Test coverage for the entire application.
 
