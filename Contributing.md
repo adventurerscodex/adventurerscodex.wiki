@@ -37,6 +37,11 @@ As this is Javascript, the code style guide is as follows.
 
 **File Naming:** All files with multi-word names should be seperated with underscores (i.e. `node_modules` or `ability_scores`); hyphens are strongly discouraged.
 
+To check if your code adheres to the style, run the linter.
+
+```bash
+$ npm run lint
+```
 
 Issues and Features
 ===================
