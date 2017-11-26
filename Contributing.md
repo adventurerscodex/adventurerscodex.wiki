@@ -43,6 +43,8 @@ To check if your code adheres to the style, run the linter.
 $ npm run lint
 ```
 
+Now that we are using webpack, please use ES6 and ES7.
+
 Issues and Features
 ===================
 
@@ -53,7 +55,7 @@ Technologies
 ============
 
 Knockout.js for the front end.
-jQuery for the async networking.
 Bootstrap for the styling.
+Webpack for module bundling.
 Mocha for unittesting
-Karma, Grunt, and Istanbul for measuring code converage.
+Karma for running tests.
