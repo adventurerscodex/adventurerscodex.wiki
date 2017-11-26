@@ -3,6 +3,13 @@ For Developers
 
 If you're looking to help out with developing Adventurer's Codex, then follow these quick steps to get the project set up.
 
+## Dependencies
+
+Adventurer's Codex requires the following programs:
+
+* Node
+* NPM
+
 ## Installation
 
 ```bash
