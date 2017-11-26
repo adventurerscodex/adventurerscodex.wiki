@@ -57,5 +57,5 @@ Technologies
 Knockout.js for the front end.
 Bootstrap for the styling.
 Webpack for module bundling.
-Mocha for unittesting
+Mocha for unittesting.
 Karma for running tests.
