@@ -1,3 +1,5 @@
+# Not relevant after December 15, 2017
+
 # Dependencies
 - Has to be run on mac or linux
 - For Mac: ```brew install gnu-tar --with-default-names```
