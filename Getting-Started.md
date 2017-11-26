@@ -9,6 +9,7 @@ If you're looking to help out with developing Adventurer's Codex, then follow th
 $ git clone https://github.com/adventurerscodex/charactersheet.git
 $ cd charactersheet
 $ npm install
+$ npm run start
 ```
 
 ## Testing
@@ -17,6 +18,14 @@ If you'd like to run the tests, you can do so like this:
 
 ```bash
 $ npm test
+```
+
+## Linting
+
+To run the linter, use the following command.
+
+```bash
+$ npm run lint
 ```
 
 ## Making the Docs
@@ -50,10 +59,13 @@ $ npm install
 If you're hosting Adventurer's Codex locally, then you can serve the charactersheet folder like so:
 
 ```bash
-$ npm install -g serve
-$ serve charactersheet/
+$ npm run start
 ```
 
-If you're looking to deploy Adventurer's Codex to a sever, for public use, then you'll need something more robust than `npm serve`.
+If you're hosting Adventurer's Codex on a server, then you can serve the charactersheet folder like so:
+
+```bash
+$ npm run build
+```
 
 Since Adventurer's Codex is an entirely client-side application, there's no need for anything more complicated than static file hosting. Simply extract the `charactersheet` directory to your `static/` files directory in Apache, Nginx, S3, etc and load up the page!
