@@ -1,4 +1,4 @@
-How to Contribute to Charactersheet
+How to Contribute to Adventurer's Codex
 ===================================
 
 It's easy!
