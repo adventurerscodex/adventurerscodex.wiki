@@ -50,6 +50,8 @@ Issues and Features
 
 Please look through the issues list and feel free to ask questions! A lot of the issues can appear terse, but its probably because they're 'notes to our future-selves'. If a feature looks interesting to you, but you're not clear on the details, ask away!
 
+For more information on what kinds of issues are good to start tackling, checkout our [Issue Label Guide](https://github.com/adventurerscodex/adventurerscodex/wiki/label-guide)
+
 
 Technologies
 ============
